@@ -1,0 +1,3 @@
+all codes are working to run use  :-
+g++ filename.cpp -o filename
+.\filename
